@@ -1,0 +1,219 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+
+.text-asli1{
+    font-family: 'Hind Madurai', Inter, Nunito, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+.card {
+    border: 1px solid #dee2e6;
+    border-radius: 10px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-height: 1px;
+    justify-content: center;
+}
+
+.card-body {
+    padding: 10px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.card-title {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #395247;
+    margin-top: 4px;
+    margin-bottom: 1px;
+    text-align: left;
+}
+
+.detail-itemup {
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    text-align: center;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.detail-item {
+    margin-bottom: 15px;
+    padding-bottom: 1px;
+    text-align: center;
+}
+
+.detail-label {
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+}
+
+.detail-value {
+    font-weight: 400;
+    color: #666;
+    margin: 0;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-left: -5px;
+    margin-right: -5px;
+}
+
+.col-md-6 {
+    flex: 0 0 calc(40% - 10px);
+    max-width: calc(50% - 10px);
+    padding: 15px 0px 0px 0px;
+    border: 2px solid #dee2e6;
+    border-radius: 10px;
+    margin-bottom: 1px;
+    margin-right: 10px;
+}
+
+.col-md-6:last-child {
+    margin-right: 0;
+}
+
+.col-md-4 {
+    font-size: 0.75rem;
+    padding: 12px;
+    flex: 0 0 calc(14.3333% - 13px);
+    max-width: calc(33.3333% - 20px);
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    border: 1px solid #dee2e6;
+    min-height: 63px;
+}
+
+.col-md-4:last-child {
+    margin-right: 0;
+}
+
+.col-md-4 p {
+    margin: 0;
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+}
+
+p {
+    margin: 0;
+    padding: 0;
+}
+
+.mt-4 {
+    margin-top: 0.8rem !important;
+}
+
+.mb-4 {
+    margin-bottom: 1.5rem;
+}
+
+
+.gambar-logo {
+    width: 20px;
+    margin-right: 10px;
+    display: inline-block;
+  }
+  
+  .col-md-8 {
+    padding: 10px;
+    margin-bottom: 10px;
+    flex: 0 0 54.667%;
+    max-width: 66.66667%;
+}
+
+.col-md-3 {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.tombol-back {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 40px;
+    margin-left: 10px;
+}
+
+.tombol-back .icon {
+    font-size: 1.5rem;
+    background-color: #ffffff;
+    color: #395247;
+}
+
+.export {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1px 1px;
+    border-radius: 9px;
+    margin-left: -10px;
+}
+
+.export .icon {
+    margin-right: -8px;
+    font-size: 1.25rem;
+}
+
+.export .text {
+    font-size: 1rem;
+    color: #fff;
+}
+
+#btn-logbook-sidebar {
+    background-color: #f8f9fc;
+    color: #2b3f37;
+    border: none;
+    width: 100%;
+    text-align: left;
+    padding: 10px 15px;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#btn-logbook-sidebar:hover {
+    background-color: #2b3f37;
+    color: #cbbd29;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#btn-logbook-sidebar:focus {
+    outline: none;
+    box-shadow: 0 0 5px rgba(241, 196, 15, 0.8);
+}
+
+#btn-logbook-sidebar i {
+    font-size: 18px;
+}
+
+#btn-logbook-sidebar i.fas.fa-book {
+    color: #2b3f37;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+#btn-logbook-sidebar:hover i.fas.fa-book {
+    color: #cbbd29;
+}
+
+#btn-logbook-sidebar:active i.fas.fa-book {
+    color: #cbbd29;
+}

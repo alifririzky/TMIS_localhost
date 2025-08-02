@@ -1,0 +1,128 @@
+.boiler-report {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.boiler-report .card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.boiler-report .text-judul {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.boiler-report .table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.boiler-report .table th,
+.boiler-report .table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.boiler-report .table th {
+    background-color: #2c3e50;
+    color: #fff;
+    font-weight: bold;
+}
+
+.boiler-report .table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.boiler-report .table tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+.boiler-report .form-control {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+}
+
+.boiler-report .form-control:focus {
+    border-color: #2c3e50;
+    outline: none;
+    box-shadow: 0 0 5px rgba(44, 62, 80, 0.5);
+}
+
+.boiler-report .btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.boiler-report .btn-primary {
+    background-color: #2c3e50;
+    color: #fff;
+}
+
+.boiler-report .btn-primary:hover {
+    background-color: #1a252f;
+}
+
+.boiler-report textarea.form-control {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.boiler-report .row {
+    margin-bottom: 15px;
+}
+
+.boiler-report .col-md-12 {
+    width: 100%;
+}
+
+.boiler-report .col-md-8 {
+    width: 66.6667%;
+}
+
+.boiler-report .mt-2 {
+    margin-top: 8px;
+}
+
+.boiler-report .mt-4 {
+    margin-top: 16px;
+}
+
+.boiler-report .mb-4 {
+    margin-bottom: 16px;
+}
+
+@media (max-width: 768px) {
+    .boiler-report .table th,
+    .boiler-report .table td {
+        padding: 8px;
+    }
+
+    .boiler-report .form-control {
+        font-size: 12px;
+    }
+
+    .boiler-report .btn {
+        font-size: 14px;
+        padding: 8px 16px;
+    }
+
+    .boiler-report .text-judul {
+        font-size: 20px;
+    }
+}

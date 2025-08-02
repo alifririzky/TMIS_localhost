@@ -1,0 +1,308 @@
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  word-wrap: break-word;
+  background-color: #FFFFFF;
+  background-clip: border-box;
+  border: 1px solid rgba(0, 0, 0, 0.125);
+  border-radius: 34px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.5);
+  border-radius: 1.3rem;
+}
+
+.card-body {
+  flex: 1 1 auto;
+  min-height: 1px;
+  padding: 1.25rem;
+  padding-top: 0.1rem;
+  background-color: #fff;
+
+}
+
+.card-body2 {
+  padding: 1.75rem 1.5625rem;
+  align-items: center;
+}
+
+.card2 {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  word-wrap: break-word;
+  background-color: #436054;
+  background-clip: border-box;
+  border: 1px solid rgba(0, 0, 0, 0.125);
+  border-radius: 34px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.5);
+  border-radius: 1.3rem;
+}
+
+h3.card-title {
+  font-size: 14px;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow', sans-serif madurai;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 0.1;
+  color: #000000;
+}
+
+h2.card-title {
+  font-size: 14px;
+  font-family: inter;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #000000;
+}
+
+.card-masuk{
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  word-wrap: break-word;
+  background-color: #e48e8e;
+  background-clip: border-box;
+  border: 1px solid rgba(0, 0, 0, 0.125);
+  border-radius: 34px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.5);
+  border-radius: 1.3rem;
+}
+
+.card-bodymasuk{
+    flex: 1 1 auto;
+    min-height: 1px;
+    padding: 1.25rem; 
+    margin-top: 3rem;
+    margin-left: 2rem;
+    margin-right: 2rem;
+  }
+
+
+
+
+.gambarcard {
+  background: url("../images/auth/mask-group-8A9.png");
+  background-size: contain;
+  background-color: transparent;
+  width: 245px;
+  height: auto;
+}
+
+.gambarcard2 {
+  background: url("../images/auth/mask-group-4HT.png");
+  background-size: contain;
+  background-color: transparent;
+  width: 245px;
+  height: auto;
+
+}
+
+.gambarcard3 {
+  background: url("../images/auth/mask-group-M4H.png");
+  background-size: contain;
+  background-color: transparent;
+  width: 245px;
+  height: auto;
+}
+
+.gambarcard4 {
+  background: url("../images/auth/mask-group-P4Z.png");
+  background-size: contain;
+  background-color: transparent;
+  width: 245px;
+  height: auto;
+}
+
+.text1 {
+  color: #000000;
+  text-align: left;
+  font-size: 13px;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow', sans-serif madurai;
+  font-style: bold;
+  font-weight: 400;
+}
+
+.text2 {
+  color: #B0B0B0;
+  text-align: left;
+  font-size: 13px;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow', sans-serif madurai;
+
+}
+
+.text3 {
+  color: #B0B0B0;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow', sans-serif madurai;
+  font-style: bold;
+  font-size: 13px;
+}
+
+.text4 {
+  color: #B0B0B0;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow', sans-serif madurai;
+  font-style: bold;
+  font-weight: 400;
+  font-size: 13px;
+}
+
+.c-masuk {
+  border-bottom-left-radius: 19.5px;
+  border-bottom-right-radius: 19.5px;
+}
+
+.c-keluar {
+  border-bottom-left-radius: 19.5px;
+  border-bottom-right-radius: 19.5px;
+}
+
+.profil-kata1 {
+  color: #000000;
+  text-align: left;
+  font-size: 14px;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow', sans-serif madurai;
+  font-style: bold;
+  font-weight: 400;
+  margin-top: -10px;
+}
+
+.profil-kata2 {
+  color: #AAAAAA;
+  text-align: left;
+  font-size: 10px;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow', sans-serif madurai;
+  font-style: bold;
+  font-weight: 400;
+}
+
+.pdf {
+  display: flex;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.gambarset{
+  width: 20px;
+  height: 30px;
+}
+
+.gambar-togel{
+  width: 20px;
+  height: 20px;
+  margin-top: 200px;
+}
+
+.gambar-bawah{
+  width: 140px;
+  height: 55px;
+}
+
+.gambar-bawah2{
+  width: 30px;
+  height: 45px;
+  display: none;
+}
+
+.margin-kurang{
+  margin-top: -20px;
+}
+ .margin-tambah{
+  margin-top: 20px;
+ }
+
+.text-atas{
+  font-size:60px;
+   font-family: madurai; 
+   font-weight:bold;
+   margin:-20px;
+}
+
+.text-atas2{
+   font-family: madurai; 
+   margin-top: 5px;
+   font-size: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.navbar-toggler:hover .gambar-bawah {
+  display: none;
+}
+
+.navbar-toggler:hover .gambar-bawah2 {
+  display: block;
+}
+
+
+
+
+
+
+
+.auth .brand-logo1 {
+  margin-bottom: 2rem;
+}
+
+.auth .brand-logo1 img {
+  width: 50px;
+}
+.navbar .navbar-brand-wrapper .navbar-brand.brand-logo1-mini {
+  display: none;
+}
+
+.navbar .navbar-brand-wrapper .navbar-brand.brand-logo1-mini img {
+  width: calc(5px - 20px);
+  max-width: 25%;
+  height: 10px;
+  margin: auto;
+}
+
+.navbar .navbar-brand-wrapper .navbar-brand.brand-logo1 {
+  display: none;
+}
+
+.navbar .navbar-brand-wrapper .navbar-brand.brand-logo1-mini {
+  display: inline-block;
+}
+
+
+@media (max-width: 480px) {
+  .navbar .navbar-brand-wrapper {
+    width: 55px;
+  }
+
+  .navbar .navbar-brand-wrapper .brand-logo1-mini {
+    padding-top: 0px;
+  }
+}
+.sidebar .sidebar-brand-wrapper .sidebar-brand.brand-logo1-mini {
+  display: none;
+  align-items: center;
+}
+
+.sidebar .sidebar-brand-wrapper .sidebar-brand.brand-logo1-mini img {
+  width: calc(150px - 3px);
+  max-width: 100%;
+  height: 50px;
+  margin-top: 75%;
+  margin-left: 20%;
+  margin-bottom: 8px;
+}
+

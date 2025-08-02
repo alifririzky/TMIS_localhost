@@ -1,0 +1,56 @@
+ALTER TABLE me_alatmesin
+    ALTER COLUMN spare_alat TYPE INT USING spare_alat::INTEGER;
+
+
+CREATE TABLE user_logbook (
+    id VARCHAR(255) PRIMARY KEY,
+    user_id INT NOT NULL,
+    fitur_key INT NOT NULL,
+    aksi_key INT NOT NULL,
+    tanggal TIMESTAMP(0) DEFAULT CURRENT_TIMESTAMP
+);
+
+
+CREATE TABLE log_fiturkey (
+    fitur_key SERIAL PRIMARY KEY,
+    fitur_name VARCHAR(255) NOT NULL
+);
+
+CREATE TABLE log_aksikey (
+    aksi_key SERIAL PRIMARY KEY,
+    aksi_name VARCHAR(255) NOT NULL
+);
+
+INSERT INTO log_fiturkey (fitur_key, fitur_name) VALUES
+    (1, 'Laporan Otomotif Harian'),
+    (2, 'Laporan Perbaikan'),
+    (3, 'Daftar Alat');
+
+INSERT INTO log_aksikey (aksi_key, aksi_name) VALUES
+    (1, 'Insert'),
+    (2, 'Edit'),
+    (3, 'Delete');
+
+INSERT INTO me_lokasi (id, nama_lokasi) VALUES
+    (1, 'SM1'),
+    (2, 'SM2'),
+    (3, 'SM3'),
+    (4, 'SM4'),
+    (5, 'SM5'),
+    (6, 'HWG'),
+    (7, 'BALL MILL'),
+    (8, 'F.LINE');
+
+CREATE TABLE me_historypp (
+    id VARCHAR(255) PRIMARY KEY,
+    id_lokasi INT NOT NULL,
+    id_alatmesin INT NOT NULL,
+    id_jenisalat INT NOT NULL,
+    pp_unitaplikasi VARCHAR(255) NOT NULL,
+    pp_area VARCHAR(255) NOT NULL,
+    pp_jenisrusak VARCHAR(255) NOT NULL,
+    pp_perbaiki VARCHAR(255) NOT NULL,
+    pp_targetwaktu INT NOT NULL,
+    pp_pilihperbaikan VARCHAR(255) NOT NULL,
+    pp_tanggal TIMESTAMP(0) DEFAULT CURRENT_TIMESTAMP
+);

@@ -1,0 +1,136 @@
+  .text-atas {
+      text-align: center;
+      font-size: 60px;
+      font-family: montserrat;
+      font-weight: bold;
+      color: #436054;
+      line-height: 38px;
+  }
+
+  .text-atas2 {
+      font-family: montserrat;
+      font-weight: bold;
+      margin-top: 8px;
+      font-size: 20px;
+      text-align: center;
+      color: #454545;
+  }
+
+  .text-asli {
+      font-family: montserrat;
+  }
+
+  .card-stat {
+      border-radius: 20px;
+      box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.5);
+
+  }
+
+  .gambarcard {
+      background: url("../img/mask-group-8A9.png");
+      background-size: cover;
+      background-color: transparent;
+  }
+
+  .gambarcard2 {
+      background: url("../img/mask-group-4HT.png");
+      background-size: cover;
+      background-color: transparent;
+
+  }
+
+  .gambarcard3 {
+      background: url("../img/mask-group-M4H.png");
+      background-size: cover;
+      background-color: transparent;
+  }
+
+  .gambarcard4 {
+      background: url("../img/mask-group-P4Z.png");
+      background-size: cover;
+      background-color: transparent;
+  }
+
+  .mar-top {
+      margin-top: -5px;
+  }
+
+  .mar-l {
+      margin-left: 5rem;
+  }
+
+  .c-masuk {
+      background-color: #436054;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+      color: #fff;
+      padding: 14px;
+  }
+
+  .c-keluar {
+      background-color: #E84B09;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+      color: #fff;
+      padding: 14px;
+  }
+
+
+  .pdf {
+      color: #000;
+      font-weight: 700;
+      font-size: 2rem;
+      margin: 0;
+  }
+
+  .text1 {
+      color: #000000;
+      font-family: montserrat;
+      font-weight: bold;
+  }
+
+  .text2 {
+      color: #b0b0b0;
+      font-family: montserrat;
+      font-style: bold;
+  }
+
+  .card-radius {
+      border-radius: 20px;
+  }
+
+  .text-out {
+      color: #000000;
+      font-family: montserrat;
+      font-weight: 400;
+      font-size: 14px;
+  }
+
+  .text-out1{
+      color: #000000;
+      font-family: montserrat;
+      font-weight: 600;
+      font-size: 16px;
+      text-align: center;
+  }
+
+  .btn-out {
+      font-family: montserrat;
+      font-weight: 600;
+      font-size: 13px;
+      color: #fff;
+      background-color: #436054;
+  }
+
+  .bor-out{
+    background-color: #9a2107;
+  }
+
+.custom-jumbotron {
+    background-color:  #f8f9fc;
+    color: #222222;
+}
+
+.custom-jumbotron {
+    margin-top: 50px;
+}

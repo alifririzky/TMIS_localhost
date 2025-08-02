@@ -1,0 +1,40 @@
+.text-judul {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: 28px;
+    color: #000;
+    text-align: left;
+}
+
+.text-jumlah {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    color: #B5B7C0;
+    text-align: left;
+}
+
+.tambah {
+    font-weight: 600;
+    color: #fff;
+    text-align: left;
+    font-size: 15px;
+}
+
+.head-masuk{
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    color: #000;
+}
+
+.body-masuk{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    color: #000;
+}
+
+.gambar-edit{
+    width: 30px;
+    height: 30px;
+}

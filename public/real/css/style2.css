@@ -1,0 +1,86 @@
+.login-bg {
+  background: url(".../real/img//bgimage-3.jpg");
+  background-size: cover;
+}
+
+.bg-prim {
+  background-image: url("../img/bgimage-3.jpg");
+  background-size: cover;
+}
+
+.text-judul-lo {
+  font-size: 13px;
+  font-family: montserrat;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1px;
+  color: #5B5B5B;
+}
+
+h2.card-title {
+  font-size: 12px;
+  font-family: montserrat;
+  font-weight: 700;
+  margin-bottom: 13px;
+  color: #5B5B5B;
+}
+
+.c-log {
+  border-radius: 3rem;
+  padding-top: 3rem;
+}
+
+.gambar {
+  width: 110px;
+  height: auto;
+  position: absolute;
+  top: 32.5%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+.small-image {
+  width: 180px;
+  height: auto;
+  margin-top: 30px;
+  margin-left: 25px;
+  margin-right: 20px;
+  margin-bottom: 1px;
+}
+
+.bottom-sentence {
+  margin-top: 20px;
+  color: #555;
+}
+
+.card-login {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  word-wrap: break-word;
+  background-color: #FFFFFF;
+  background-clip: border-box;
+  border: 1px solid rgba(0, 0, 0, 0.125);
+  border-radius: 34px;
+  margin-top: 13.2rem;
+  margin-bottom: 20px;
+  box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.5);
+  border-radius: 3rem;
+}
+
+.br-1{
+  border-radius: 1rem;
+}
+
+.br-2{
+  border-radius: 2rem;
+}
+
+.form1{
+  background-color: #D7CDCD;
+  color: #557b6b;
+  font-family: montserrat;
+  border-color: #D7CDCD;
+}

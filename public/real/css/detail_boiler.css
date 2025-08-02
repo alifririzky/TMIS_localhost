@@ -1,0 +1,217 @@
+.card-title {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #395247;
+    margin-top: 4px;
+    margin-bottom: 1px;
+    text-align: left;
+}
+
+#detail-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 2px solid #395247;
+}
+
+#detail-table th, 
+#detail-table td {
+  border: none;
+  padding: 12px;
+}
+
+#detail-table th tr {
+  border-bottom: 2px solid #395247;
+}
+
+#detail-table th {
+  background-color: #395247;
+  color: white;
+  text-align: center;
+  font-weight: bold;
+}
+
+#detail-table tbody tr:nth-child(2) {
+  background-color: #ffffff;
+  border-bottom: 2px solid #395247;
+}
+
+#detail-table th, #detail-table td {
+  text-align: center;
+  vertical-align: middle;
+}
+
+.pb-3,
+.py-3 {
+    padding-bottom: 0.1rem !important
+}
+
+.table {
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  
+.table thead th {
+    font-size: 13.5px;
+    color: #ffffff;
+    background-color: #395247;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 12px;
+}
+
+.dataTables_wrapper .dataTables_length {
+  display: none;
+}
+
+.dataTables_filter input {
+  font-size: 10px;
+  width: 10px;
+  padding: 8px;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.dataTables_filter label {
+  font-size: 0px;
+  color: #333;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.dataTables_filter {
+  margin-bottom: 0px;
+}
+
+.table tbody tr:nth-child(odd) {
+  background-color: #e9eaee;
+}
+
+.table tbody tr:nth-child(even) {
+  background-color: #e9eaee;
+}
+
+.card-header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #6c757d;
+}
+
+.card-header h4 {
+    color: #395247;
+}
+
+#btn-logbook-sidebar {
+    background-color: #f8f9fc;
+    color: #2b3f37;
+    border: none;
+    width: 100%;
+    text-align: left;
+    padding: 10px 15px;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+#btn-logbook-sidebar:hover {
+  background-color: #2b3f37;
+  color: #cbbd29;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#btn-logbook-sidebar:focus {
+  outline: none;
+  box-shadow: 0 0 5px rgba(241, 196, 15, 0.8);
+}
+
+#btn-logbook-sidebar i {
+  font-size: 18px;
+}
+
+#btn-logbook-sidebar i.fas.fa-book {
+  color: #2b3f37;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+#btn-logbook-sidebar:hover i.fas.fa-book {
+  color: #cbbd29;
+}
+
+#btn-logbook-sidebar:active i.fas.fa-book {
+  color: #cbbd29;
+}
+
+#detail-mesin-info {
+  font-size: 1rem;
+  margin-top: -14px !important;
+  color: #6c757d;
+}
+
+.detail-item {
+  margin-bottom: 15px;
+  padding-bottom: 1px;
+  text-align: center;
+}
+
+.detail-label {
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+}
+
+.detail-value {
+  font-weight: 400;
+  color: #666;
+  margin: 0;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-left: -5px;
+  margin-right: -5px;
+}
+
+.col-md-4 {
+  flex: 0 0 calc(33% - 10px);
+  max-width: calc(50% - 10px);
+  padding: 15px 0px 0px 0px;
+  border: 2px solid #395247;
+  border-radius: 10px;
+  margin-bottom: 1px;
+  margin-right: 10px;
+}
+
+.col-md-4:last-child {
+  margin-right: 0;
+}
+
+
+.mt-4 {
+  margin-top: 0.8rem !important;
+}
+
+.mb-4 {
+  margin-bottom: 1.5rem;
+}
+
+.tombol-back {
+  position: relative;
+  top: 11px;
+  right: -14px;
+  padding: 6px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 55px;
+  height: 51px;
+  margin-left: 10px;
+}
+
+.tombol-back .icon {
+  font-size: 1.5rem;
+  background-color: #ffffff;
+  color: #395247;
+}
+
